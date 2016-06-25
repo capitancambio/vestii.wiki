@@ -4,6 +4,10 @@ Vestii's intention is to play with [Galvanic Vestibular Stimulation](https://en.
 
 ## Related Literature
 
+VSG
+
+* [http://www.nature.com/articles/srep10168](http://www.nature.com/articles/srep10168)
+
 Arduino module for pad driving
 
 * [https://arduino-info.wikispaces.com/MotorDrivers](https://arduino-info.wikispaces.com/MotorDrivers)
